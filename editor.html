@@ -215,7 +215,7 @@
 					});
 
 					function importData(data) {
-						if (!(/\S/.test(data)) || !window.confirm($I("save.import.confirmation.msg"))) {
+						if (!(/\S/.test(data))) {
 							return;
 						}
 						var success = gamePage.importSave(data);
